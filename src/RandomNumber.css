@@ -11,9 +11,9 @@ body {
 
 .container {
   width: 400px;
-  margin: 100px auto;
+  margin: 150px auto;
   padding: 30px;
-  background: white;
+  background: rgb(224, 233, 227);
   border-radius: 12px;
   text-align: center;
   box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
